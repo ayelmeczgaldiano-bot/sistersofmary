@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission & Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <a href="../Home/index.html"></a>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#001329',      /* Deep Midnight Blue */
+                            navy: '#002244',      /* Rich Navy */
+                            classic: '#000080',   /* Classic Navy Blue */
+                            primary: '#003366',   /* True Blue */
+                            secondary: '#0066cc', /* Royal Blue */
+                            sky: '#e6f2ff',       /* Light Sky Tint */
+                            accent: '#38bdf8'     /* Sky Blue Accent */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+        
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+        }
+        .font-heading {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(224, 242, 254, 0.85), rgba(224, 242, 254, 0.95)), url('birthday.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-sky-50/50 text-slate-900 antialiased">
+
+    <!-- Header / Nav -->
+     <nav class="fixed top-0 w-full z-[100] bg-white/95 backdrop-blur-md border-b border-blue-100 text-blue-900 transition-all duration-300" id="mainNav">
+        <div class="max-w-7xl mx-auto px-4 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                
+                <!-- BRAND LOGO -->
+                <a href="../Home/index.html" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 bg-white rounded-full p-1 flex items-center justify-center border-2 border-blue-500 group-hover:scale-105 transition-transform">
+                        <img src="logo.webp" alt="Sisters of Mary Logo" class="w-full h-full rounded-full object-cover" onerror="this.src='https://placehold.co/100x100/003366/ffffff?text=SOM'">
+                    </div>
+                    <div>
+                        <h1 class="text-base sm:text-lg font-bold leading-tight tracking-tight text-blue-950 group-hover:text-blue-600 transition-colors"> Sisters of Mary</h1>
+                        <p class="text-[9px] uppercase tracking-widest font-semibold text-blue-600 opacity-90">Of Banneux, Inc.</p>
+                    </div>
+                </a>
+                <div class="flex items-center gap-4">
+                    <a href="../Home/index.html" class="flex items-center gap-2 px-5 py-2.5 text-sm font-bold text-white bg-blue-600 hover:bg-blue-500 rounded-xl transition duration-200 shadow-lg shadow-blue-500/20">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Back to Home</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="hero-bg py-28 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="text-blue-600 uppercase tracking-widest font-semibold text-xs md:text-sm mb-4 block">Philosophy, Mission & Vision</span>
+            <h1 class="font-heading text-3xl md:text-5xl font-bold italic text-blue-950 leading-tight max-w-2xl mx-auto mb-8">
+                "The Glory Of God Is Man Fully Alive"
+            </h1>
+            <div class="w-24 h-1 bg-blue-500 mx-auto mb-8"></div>
+            <p class="text-blue-900/90 text-base md:text-lg leading-relaxed max-w-3xl mx-auto font-light">
+                Established with a profound commitment to nurturing the minds and hearts of young learners, our institution stands as a symbol of hope and empowerment in the realm of education. With a rich history spanning 6 decades, we have remained steadfast in our mission to provide quality education that not only equips students with academic knowledge and life skills but also instills in them the Christian values.
+            </p>
+        </div>
+    </section>
+
+    <section class="w-full">
+        
+        <div class="flex flex-col lg:flex-row min-h-[500px]">
+            <div class="lg:w-1/2 relative min-h-[350px] lg:min-h-auto overflow-hidden group">
+                <img src="home-philosophy sms.jpg" alt="Philosophy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-blue-400/10 group-hover:bg-transparent transition-colors duration-500"></div>
+            </div>
+            <div class="lg:w-1/2 bg-blue-300 p-8 md:p-16 lg:p-24 flex flex-col justify-center">
+                <div class="max-w-xl">
+                    <h2 class="font-heading text-7xl md:text-7xl font-bold text-center text-blue-950 mb-6">Philosophy</h2>
+                    <div class="w-16 h-1 bg-blue-700 mb-6"></div>
+                    <p class="text-base md:text-lg leading-relaxed text-blue-900">
+                       The Sisters of Mary Schools-Philippines believes that the Almighty God is
+                       the very reason of its existence and is therefore the core of its curriculum.
+                       Hence, it is firm in its mission of alleviating the suffering of the poor by
+                       providing them with high quality education intensive on vocational-technical
+                       training molding them into individuals imbued with moral virtues.<br>
+
+                       <br>It adheres to its commitment of providing the learners with varied learning
+                        opportunities to strengthen their potential that will prepare them for real-life
+                       challenges and for a better tomorrow.<br>
+
+                       <br>It remains steadfast to its advocacy of fostering brotherly love among its learners
+                       while developing physically, mentally, emotionally, socially, and spiritually 
+                       into new disciples of God.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row-reverse min-h-[500px]">
+            <div class="lg:w-1/2 relative min-h-[350px] lg:min-h-auto overflow-hidden group">
+                <img src="mission.png" alt="Mission" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-blue-400/10 group-hover:bg-transparent transition-colors duration-500"></div>
+            </div>
+            <div class="lg:w-1/2 bg-blue-400 p-8 md:p-16 lg:p-24 flex flex-col justify-center">
+                <div class="max-w-xl">
+                    <h2 class="font-heading text-7xl md:text-7xl font-bold text-center text-blue-700 mb-6">Mission</h2>
+                    <div class="w-16 h-1 bg-blue-600 mb-6"></div>
+                    <p class="text-base md:text-lg leading-relaxed text-blue-800">
+                        Inspired by her patroness, the Virgin of the Poor, the Sisters of Mary
+                        Technical Eduacatin Institute Cavite/Cebu, Inc.,shall direct its energy
+                        and resources to the poorest of the poor youth of the country by way of
+                        providing them with high quality secondary eduatio intensive on voacational 
+                        technical curriculum molding them into citizen committed to serve the 
+                        nation, to love their fellow being, and spread moral and spiritual values
+                        based on the Gospels. 
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row min-h-[500px]">
+            <div class="lg:w-1/2 relative min-h-[350px] lg:min-h-auto overflow-hidden group">
+                <img src="vision.png" alt="Vision" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-blue-400/10 group-hover:bg-transparent transition-colors duration-500"></div>
+            </div>
+            <div class="lg:w-1/2 bg-blue-600 p-8 md:p-16 lg:p-24 flex flex-col justify-center">
+                <div class="max-w-xl">
+                    <h2 class="font-heading text-7xl md:text-7xl font-bold text-center text-blue-100 mb-8">Vision</h2>
+                    <div class="w-16 h-1 bg-blue-500 mb-6"></div>
+                    <p class="text-base md:text-lg leading-relaxed text-white">
+                        The Sisters of Mary Schools-Philippines envisions that the graduates, 
+                        in their everyday life and in the pursuit of their calling, will become
+                        the new disciples in spreading the work of redemption, and at the same
+                        time teach and lead by example the Marian virtues of simplicity, charity,
+                        gratitude and joy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy / Global Influence Stats Section -->
+    <section class="bg-blue-200 py-20 px-4 sm:px-6 lg:px-8 border-y border-blue-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="space-y-2 p-4">
+                    <div class="inline-flex p-3 bg-blue-50 text-blue-600 rounded-xl mb-2">
+                        <i class="fa-solid fa-earth-americas text-2xl"></i>
+                    </div>
+                    <h4 class="text-4xl font-extrabold text-blue-950 tracking-tight font-serif">6+</h4>
+                    <p class="text-slate-500 font-semibold text-sm uppercase tracking-wider">Countries</p>
+                </div>
+                <div class="space-y-2 p-4">
+                    <div class="inline-flex p-3 bg-blue-50 text-blue-600 rounded-xl mb-2">
+                        <i class="fa-solid fa-person-shelter text-2xl"></i>
+                    </div>
+                    <h4 class="text-4xl font-extrabold text-blue-950 tracking-tight font-serif">20k+</h4>
+                    <p class="text-slate-500 font-semibold text-sm uppercase tracking-wider">Students</p>
+                </div>
+                <div class="space-y-2 p-4">
+                    <div class="inline-flex p-3 bg-blue-50 text-blue-600 rounded-xl mb-2">
+                        <i class="fa-solid fa-user-graduate text-2xl"></i>
+                    </div>
+                    <h4 class="text-4xl font-extrabold text-blue-950 tracking-tight font-serif">160K+</h4>
+                    <p class="text-slate-500 font-semibold text-sm uppercase tracking-wider">Graduates</p>
+                </div>
+                <div class="space-y-2 p-4">
+                    <div class="inline-flex p-3 bg-blue-50 text-blue-600 rounded-xl mb-2">
+                        <i class="fa-solid fa-hands-holding-child text-2xl"></i>
+                    </div>
+                    <h4 class="text-4xl font-extrabold text-blue-950 tracking-tight font-serif">5</h4>
+                    <p class="text-slate-500 font-semibold text-sm uppercase tracking-wider">Year Program</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+   <!-- ==========================================
+         FOOTER 
+         ========================================== -->
+    <footer class="bg-brand-dark py-16 text-white overflow-hidden relative border-t border-brand-primary">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">Sisters of Mary</h3>
+                    <p class="text-blue-200 max-w-md mb-6 leading-relaxed text-sm">Dedicated to serving the poorest of the poor by providing quality education and a loving home to children in need across the globe.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-brand-accent uppercase tracking-widest text-xs">Contact Info</h4>
+                    <ul class="space-y-4 text-blue-100 text-sm">
+                        <li class="flex gap-3"><i class="fa-solid fa-location-dot mt-1 text-brand-accent"></i> Biga II, Silang, Cavite, Philippines</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-envelope mt-1 text-brand-accent"></i> info@facfi.org.ph</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-white/10 text-center">
+                <p class="text-blue-300 text-[10px] md:text-xs font-medium uppercase tracking-[0.2em]">&copy; 2026  Sisters Of Mary Of Banneux, Inc.. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
